@@ -7,6 +7,10 @@ Aplicación en **Laravel** para consultar y reservar talleres de una escuela de 
 
 **[Ver la demo del front](https://rosmery-gallardo.github.io/taller-reservas-web/)** (con datos de ejemplo, porque GitHub Pages no ejecuta PHP).
 
+![Listado de talleres de Escuela Forma con filtros por disciplina, precio y plazas libres](docs/captura.png)
+
+*El front en Angular, que consume esta API.*
+
 ## Qué demuestra
 
 - Arquitectura **MVC**: modelos Eloquent, controladores finos y vistas Blade.
